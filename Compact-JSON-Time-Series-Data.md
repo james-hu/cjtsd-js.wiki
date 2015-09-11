@@ -5,21 +5,31 @@ Compact JSON Time Series Data or in short CJTSD is the data structure for exchan
 Below is an example:
 ```json
 {
-    t: [],
-    n: [],
-    i: [],
-    d: [],
-    c: [],
-    s: [],
-    m: [],
-    x: [],
-    a: [],
-    o: []
+    "u": "s"
+    "t": [],
+    "d": [],
+    "c": [],
+    "s": [],
+    "m": [],
+    "x": [],
+    "a": [],
+    "o": []
 }
 ```
 ## Definition of fields
 
-* t - number of minutes since 
+* `u` - unit of the time values. This field is optional. Valid values for this fields are:
+** `m` - minute. This is the default value if not specified.
+** `s` - second
+** `S` - millisecond
+* `t` - number of minutes/seconds/milliseconds since Epoch (1970-01-01T00:00.00Z). This field is mandatory.
+* `d` - duration represented as number of minutes/seconds/milliseconds. This field is optional.
+* `c` - count(*). This field is optional.
+* `s` - sum(*). This field is optional.
+* `m` - min(*). This field is optional.
+* `x` - max(*). This field is optional.
+* `a` - avg(*). This field is optional.
+* `o` - any JSON object. This field is optional.
 
 ## Time before Epoch
 
