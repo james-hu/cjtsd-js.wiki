@@ -12,7 +12,7 @@ Below is an example:
     "s": [450, 234, 16, 408],
     "m": [1, 3, -9, 33],
     "x": [100, 23, 8, 35],
-    "o": [{"name": "David", "age": 33}, null, {"name": null, "age": 0},],
+    "o": [{"name": "David", "age": 33}, null, {"name": null, "age": 0}, 25]
 }
 ```
 Here's another example:
