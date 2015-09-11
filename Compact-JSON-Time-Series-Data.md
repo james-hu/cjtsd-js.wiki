@@ -21,7 +21,7 @@ Below is an example:
  * `m` - minute. This is the default value if not specified.
  * `s` - second
  * `S` - millisecond
-* `t` - array of numbers of minutes/seconds/milliseconds since Epoch (1970-01-01T00:00.00Z). This field is mandatory. 
+* `t` - array of numbers of minutes/seconds/milliseconds since local Epoch (1970-01-01T00:00.00Z in local time rather than in UTC). This field is mandatory. 
  * No null or undefined elements are allowed in this array. 
 * `d` - array of durations represented as number of minutes/seconds/milliseconds. This field is optional.
  * Null or undefined elements are allowed in this array. A null or undefined element means its actually value should be considered as the same as the previous element. Therefore, the first element in this array cannot be null or undefined.
