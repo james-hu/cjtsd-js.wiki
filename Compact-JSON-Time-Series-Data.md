@@ -1,6 +1,6 @@
 ## Introduction
 
-Compact JSON Time Series Data or in short CJTSD is the data structure for exchanging time series data. It is designed to be compact so that it consumes less space, and can be processed really fast by code.
+Compact JSON Time Series Data (or CJTSD) is the data structure for exchanging time series data. It is designed to be compact so that it consumes less space, and can be processed really fast by code.
 
 Below is an example:
 ```json
