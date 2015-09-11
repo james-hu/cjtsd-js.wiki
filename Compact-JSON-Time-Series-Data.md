@@ -15,6 +15,15 @@ Below is an example:
     "o": [{"name": "David", "age": 33}, null, {"name": null, "age": 0},],
 }
 ```
+Here's another example:
+```json
+{
+    "u": "s",
+    "t": [1441000, 1441060, 1441120, 1441180],
+    "n": [10, 13, 8, 12]
+}
+```
+
 ## Definition of fields
 
 * `u` - unit of the time values. This field is optional. Valid values for this fields are:
@@ -29,6 +38,7 @@ Below is an example:
 * `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
 * `m` - array of numbers normally represents something like the result of min(*). This field is optional.
 * `x` - array of numbers normally represents something like the result of max(*). This field is optional.
+* `n` - array of numbers that can represent anything. This field should only exist if there is no `c`, `s`, `m`, and `x` fields.
 * `o` - array of JSON objects. This field is optional.
  * Null or undefined elements are allowed in this array. 
 
