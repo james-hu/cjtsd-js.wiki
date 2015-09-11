@@ -35,7 +35,7 @@ Below is an example:
 
 ## Time before Epoch
 
-If the time is before Epoch, just use negative values for the `t` field. `n` and `i` fields should always be non-negative.
+If the time is before Epoch, just use negative values for the `t` field. `d` field should always be non-negative.
 
 ## Time zone
 
