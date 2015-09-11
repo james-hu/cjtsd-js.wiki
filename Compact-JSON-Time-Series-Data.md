@@ -19,17 +19,20 @@ Below is an example:
 ## Definition of fields
 
 * `u` - unit of the time values. This field is optional. Valid values for this fields are:
-** `m` - minute. This is the default value if not specified.
-** `s` - second
-** `S` - millisecond
-* `t` - number of minutes/seconds/milliseconds since Epoch (1970-01-01T00:00.00Z). This field is mandatory.
-* `d` - duration represented as number of minutes/seconds/milliseconds. This field is optional.
-* `c` - count(*). This field is optional.
-* `s` - sum(*). This field is optional.
-* `m` - min(*). This field is optional.
-* `x` - max(*). This field is optional.
-* `a` - avg(*). This field is optional.
-* `o` - any JSON object. This field is optional.
+ * `m` - minute. This is the default value if not specified.
+ * `s` - second
+ * `S` - millisecond
+* `t` - array of numbers of minutes/seconds/milliseconds since Epoch (1970-01-01T00:00.00Z). This field is mandatory. 
+ * No null or undefined elements are allowed in this array. 
+* `d` - array of durations represented as number of minutes/seconds/milliseconds. This field is optional.
+ * Null or undefined elements are allowed in this array. A null or undefined element means its actually value should be considered as the same as the previous element. Therefore, the first element in this array cannot be null or undefined.
+* `c` - array of numbers normally represents something like the result of count(*). This field is optional.
+* `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
+* `m` - array of numbers normally represents something like the result of min(*). This field is optional.
+* `x` - array of numbers normally represents something like the result of max(*). This field is optional.
+* `a` - array of numbers normally represents something like the result of avg(*). This field is optional.
+* `o` - array of JSON objects. This field is optional.
+
 
 ## Time before Epoch
 
