@@ -5,15 +5,14 @@ Compact JSON Time Series Data or in short CJTSD is the data structure for exchan
 Below is an example:
 ```json
 {
-    "u": "s"
-    "t": [],
-    "d": [],
-    "c": [],
-    "s": [],
-    "m": [],
-    "x": [],
-    "a": [],
-    "o": []
+    "u": "s",
+    "t": [1441000, 1441060, 1441120, 1441180],
+    "d": [60,,,],
+    "c": [10, 13, 8, 12],
+    "s": [450, 234, 16, 408],
+    "m": [1, 3, -9, 33],
+    "x": [100, 23, 8, 35],
+    "o": [{"name": "David", "age": 33}, null, {"name": null, "age": 0},]
 }
 ```
 ## Definition of fields
@@ -30,8 +29,8 @@ Below is an example:
 * `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
 * `m` - array of numbers normally represents something like the result of min(*). This field is optional.
 * `x` - array of numbers normally represents something like the result of max(*). This field is optional.
-* `a` - array of numbers normally represents something like the result of avg(*). This field is optional.
 * `o` - array of JSON objects. This field is optional.
+ * Null or undefined elements are allowed in this array. 
 
 
 ## Time before Epoch
