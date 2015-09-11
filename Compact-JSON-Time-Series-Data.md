@@ -7,7 +7,7 @@ Below is an example:
 {
     "u": "s",
     "t": [1441000, 1441060, 1441120, 1441180],
-    "d": [60,,,],
+    "d": [60, 60, 60, 60],
     "c": [10, 13, 8, 12],
     "s": [450, 234, 16, 408],
     "m": [1, 3, -9, 33],
@@ -33,12 +33,12 @@ Here's another example:
 * `t` - array of numbers of minutes/seconds/milliseconds since local Epoch (1970-01-01T00:00.00Z in local time rather than in UTC). This field is mandatory. 
  * No null or undefined elements are allowed in this array. 
 * `d` - array of durations represented as number of minutes/seconds/milliseconds. This field is optional.
- * Null or undefined elements are allowed in this array. A null or undefined element means its actually value should be considered as the same as the previous element. Therefore, the first element in this array cannot be null or undefined.
+ * Null element is not allowed in this array. A value of -1 means its actually value should be considered as the same as the previous element. So that if there a sequence of identical values that are greater than 99, you can use -1 to save some space. The first element in this array cannot be -1.
 * `c` - array of numbers normally represents something like the result of count(*). This field is optional.
 * `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
 * `m` - array of numbers normally represents something like the result of min(*). This field is optional.
 * `x` - array of numbers normally represents something like the result of max(*). This field is optional.
-* `n` - array of numbers that can represent anything. This field should only exist if there is no `c`, `s`, `m`, and `x` fields.
+* `n` - array of numbers that can represent anything. This field normally only exists if there is no `c`, `s`, `m`, and `x` fields.
 * `o` - array of JSON objects. This field is optional.
  * Null or undefined elements are allowed in this array. 
 
