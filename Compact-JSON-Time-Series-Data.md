@@ -33,7 +33,7 @@ Here's another example:
 * `t` - array of numbers of minutes/seconds/milliseconds since local Epoch (1970-01-01T00:00.00Z in local time rather than in UTC). This field is mandatory. 
  * No null or undefined elements are allowed in this array. 
 * `d` - array of durations represented as number of minutes/seconds/milliseconds. This field is optional.
- * Null element is not allowed in this array. A value of -1 means its actually value should be considered as the same as the previous element. So that if there a sequence of identical values that are greater than 99, you can use -1 to save some space. The first element in this array cannot be -1.
+ * Null element is not allowed in this array. A value of -1 means its actually value should be considered as the same as the previous element. So that if there is a sequence of identical values that are greater than 99, you can use -1 to save some space. The first element in this array cannot be -1. If the length of this array is shorter than the length of `t`, the value of the last element should be used for those missing elements. For example, if all the durations are the same, you can just populate an array that contains only one element.
 * `c` - array of numbers normally represents something like the result of count(*). This field is optional.
 * `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
 * `m` - array of numbers normally represents something like the result of min(*). This field is optional.
