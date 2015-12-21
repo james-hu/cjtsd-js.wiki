@@ -36,11 +36,11 @@ Here's another example:
  * Null element is not allowed in this array. A value of -1 means its actually value should be considered as the same as the previous element. So that if there is a sequence of identical values that are greater than 99, you can use -1 to save some space. The first element in this array cannot be -1. If the length of this array is shorter than the length of `t`, the value of the last element should be used for those missing elements. For example, if all the durations are the same, you can just populate an array that contains only one element.
 * `c` - array of numbers normally represents something like the result of count(*). This field is optional.
 * `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
+* `a` - array of numbers normally represents something like the result of avg(*). This field is optional. 
 * `m` - array of numbers normally represents something like the result of min(*). This field is optional.
 * `x` - array of numbers normally represents something like the result of max(*). This field is optional.
 * `n` - array of numbers that can represent anything. This field normally only exists if there is no `c`, `s`, `m`, and `x` fields.
 * `o` - array of JSON objects. This field is optional.
-* `a` - array of numbers normally represents something like the result of avg(*). This field is optional. 
  * Null or undefined elements are allowed in this array. 
 
 
