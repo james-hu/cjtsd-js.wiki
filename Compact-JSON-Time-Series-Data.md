@@ -40,6 +40,7 @@ Here's another example:
 * `x` - array of numbers normally represents something like the result of max(*). This field is optional.
 * `n` - array of numbers that can represent anything. This field normally only exists if there is no `c`, `s`, `m`, and `x` fields.
 * `o` - array of JSON objects. This field is optional.
+* `a` - array of numbers normally represents something like the result of avg(*). This field is optional. 
  * Null or undefined elements are allowed in this array. 
 
 
