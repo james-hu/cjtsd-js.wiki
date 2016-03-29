@@ -27,20 +27,41 @@ Here's another example:
 ## Definition of fields
 
 * `u` - unit of the time values. This field is optional. Valid values for this fields are:
- * `m` - minute. This is the default value if not specified.
+ * `m` - minute. This is the default value if the unit is not specified.
  * `s` - second
  * `S` - millisecond
 * `t` - array of numbers of minutes/seconds/milliseconds since local Epoch (1970-01-01T00:00.00Z in local time rather than in UTC). This field is mandatory. 
- * No null or undefined elements are allowed in this array. 
+ * No null or undefined element is allowed in this array. 
 * `d` - array of durations represented as number of minutes/seconds/milliseconds. This field is optional.
- * Null element is not allowed in this array. A value of -1 means its actually value should be considered as the same as the previous element. So that if there is a sequence of identical values that are greater than 99, you can use -1 to save some space. The first element in this array cannot be -1. If the length of this array is shorter than the length of `t`, the value of the last element should be used for those missing elements. For example, if all the durations are the same, you can just populate an array that contains only one element.
-* `c` - array of numbers normally represents something like the result of count(*). This field is optional.
-* `s` - array of numbers normally represents something like the result of sum(*). This field is optional.
-* `a` - array of numbers normally represents something like the result of avg(*). This field is optional. 
-* `m` - array of numbers normally represents something like the result of min(*). This field is optional.
-* `x` - array of numbers normally represents something like the result of max(*). This field is optional.
-* `n` - array of numbers that can represent anything. This field normally only exists if there is no `c`, `s`, `m`, and `x` fields.
-* `o` - array of JSON objects. This field is optional.
+ * Null element is not allowed in this array. 
+ * A value of -1 means its actual value should be considered as the same as the previous element. So that if there is a sequence of identical values that are greater than 99, you can replace them with -1s to save some space. The first element in this array cannot be -1. 
+ * If the length of this array is shorter than the length of `t`, the value of the last element should be used for those missing elements. For example, if all the durations are the same, you can just populate an array that contains only one element.
+* `c` - array of numbers normally represents something like the results of count(*). 
+ * This field is optional. 
+ * If it is present, its length must be the same as the length of `t`. 
+ * Null or undefined elements are allowed in this array. 
+* `s` - array of numbers normally represents something like the results of sum(*). 
+ * This field is optional. 
+ * If it is present, its length must be the same as the length of `t`. 
+ * Null or undefined elements are allowed in this array. 
+* `a` - array of numbers normally represents something like the results of avg(*). 
+ * This field is optional. 
+ * If it is present, its length must be the same as the length of `t`. 
+ * Null or undefined elements are allowed in this array. 
+* `m` - array of numbers normally represents something like the results of min(*). 
+ * This field is optional. 
+ * If it is present, its length must be the same as the length of `t`. 
+ * Null or undefined elements are allowed in this array. 
+* `x` - array of numbers normally represents something like the results of max(*). 
+ * This field is optional. 
+ * If this field is present, its length must be the same as the length of `t`.
+ * Null or undefined elements are allowed in this array. 
+* `n` - array of numbers that can represent anything. 
+ * This field is optional and normally only exists if there is no `c`, `s`, `m`, and `x` fields. 
+ * If this field is present, its length must be the same as the length of `t`.
+ * Null or undefined elements are allowed in this array. 
+* `o` - array of JSON objects. This field is optional. 
+ * If this field is present, its length must be the same as the length of `t`.
  * Null or undefined elements are allowed in this array. 
 
 
@@ -51,3 +72,8 @@ If the time is before Epoch, just use negative values for the `t` field. `d` fie
 ## Time zone
 
 Time zone information is not included in CJTSD. All the time values in CJTSD are relevant to an unspecified local time zone. If you need to specify the time zone, you need to pass such information by other means.
+
+## Implementations
+
+* [cjtsd-js](https://github.com/james-hu/cjtsd-js)
+* cjtsd-java
