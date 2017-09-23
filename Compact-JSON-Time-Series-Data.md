@@ -75,5 +75,6 @@ Time zone information is not included in CJTSD. All the time values in CJTSD are
 
 ## Implementations
 
-* [cjtsd-js](https://github.com/james-hu/cjtsd-js)
-* cjtsd-java
+* Javascript - [cjtsd-js](https://github.com/james-hu/cjtsd-js)
+* Java - [in jabb-core-java8](https://github.com/james-hu/jabb-core-java8/wiki/CJTSD-Java)
+* C#/.Net - [CJTSD.Net](https://github.com/james-hu/cjtsd-net)
